@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Samrat Electronics | Gurgaon</title>
+<meta name="description" content="Explore electronics and home appliances at Samrat Electronics, Gurgaon. Contact us for product enquiries.">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Inter,sans-serif;background:#050914;color:#fff}
+:root{--cyan:#00e5ff;--blue:#087cff;--muted:#9eacc0}
+header{
+ position:sticky;top:0;z-index:100;
+ background:#07101eef;backdrop-filter:blur(15px);
+ border-bottom:1px solid #19344c;
+ padding:18px 7%;display:flex;
+ justify-content:space-between;align-items:center
+}
+.logo{font-size:22px;font-weight:900;letter-spacing:1px}
+.logo span{color:var(--cyan)}
+nav{display:flex;gap:25px}
+nav a{color:#c5d1e0;text-decoration:none;font-size:13px}
+nav a:hover{color:var(--cyan)}
+.btn{
+ display:inline-block;padding:14px 22px;
+ background:linear-gradient(110deg,var(--cyan),var(--blue));
+ color:#00111b;text-decoration:none;
+ font-weight:800;font-size:13px;border-radius:7px;
+ transition:.3s
+}
+.btn:hover{transform:translateY(-3px);box-shadow:0 0 25px #00e5ff66}
+.hero{
+ min-height:620px;padding:100px 8%;
+ display:flex;align-items:center;
+ background:
+ radial-gradient(ellipse at 80% 45%,#005b9c55,transparent 55%),
+ linear-gradient(120deg,#050914,#0a1b31);
+}
+.hero-content{max-width:700px}
+.tag{color:var(--cyan);letter-spacing:4px;font-size:12px;font-weight:800}
+h1{font-size:clamp(43px,7vw,78px);line-height:1.08;margin-top:24px;font-weight:900}
+h1 span{
+ background:linear-gradient(90deg,#00e5ff,#2685ff);
+ -webkit-background-clip:text;color:transparent
+}
+.hero p{color:var(--muted);line-height:1.9;margin:25px 0 32px;max-width:550px}
+.hero-actions{display:flex;gap:15px;flex-wrap:wrap}
+.outline{
+ display:inline-block;padding:13px 22px;
+ border:1px solid var(--cyan);color:var(--cyan);
+ border-radius:7px;text-decoration:none;font-size:13px;font-weight:700
+}
+.section{padding:85px 8%}
+.heading{text-align:center;margin-bottom:45px}
+.heading small{color:var(--cyan);letter-spacing:3px;font-weight:800}
+.heading h2{font-size:35px;margin:14px 0}
+.heading p{color:var(--muted);font-size:14px;line-height:1.8}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{
+ background:#0b192a;border:1px solid #19364c;
+ border-radius:13px;overflow:hidden;transition:.3s
+}
+.card:hover{transform:translateY(-6px);border-color:var(--cyan)}
+.card img{width:100%;height:205px;object-fit:cover;background:#12243a}
+.card-info{padding:21px}
+.card-info h3{font-size:17px;margin-bottom:10px}
+.card-info p{font-size:13px;color:var(--muted);line-height:1.7;margin-bottom:16px}
+.card-info a{color:var(--cyan);text-decoration:none;font-size:13px;font-weight:800}
+.category{padding:30px;background:#0b192a;border:1px solid #19364c;border-radius:12px;transition:.3s}
+.category:hover{border-color:var(--cyan);transform:translateY(-5px)}
+.category .icon{font-size:36px}
+.category h3{margin:16px 0 10px}
+.category p{font-size:13px;color:var(--muted);line-height:1.7}
+.about{
+ display:grid;grid-template-columns:1fr 1fr;
+ gap:40px;align-items:center;
+ background:linear-gradient(120deg,#0b1d32,#07101e)
+}
+.about h2{font-size:38px;margin:18px 0}
+.about p{color:var(--muted);line-height:1.9;font-size:14px}
+.info{
+ padding:30px;background:#071323;
+ border:1px solid #19445b;border-radius:14px
+}
+.info h3{color:var(--cyan);margin-bottom:20px}
+.info p{margin:14px 0}
+.contact-box{
+ max-width:800px;margin:auto;padding:45px 25px;
+ text-align:center;background:#0b192a;
+ border:1px solid #19445b;border-radius:15px
+}
+.contact-box h2{font-size:32px;margin:18px 0}
+.contact-box p{color:var(--muted);line-height:1.8;margin-bottom:25px}
+.actions{display:flex;justify-content:center;gap:13px;flex-wrap:wrap}
+.map{
+ width:100%;height:320px;border:0;border-radius:12px;
+ margin-top:30px
+}
+footer{
+ padding:35px 8%;text-align:center;
+ border-top:1px solid #19344c;color:var(--muted);
+ font-size:12px;line-height:2
+}
+footer span{color:var(--cyan)}
+@media(max-width:750px){
+ header{padding:17px 5%}
+ nav{display:none}
+ .hero{padding:85px 6%;min-height:540px}
+ .section{padding:65px 6%}
+ .grid{grid-template-columns:1fr 1fr}
+ .about{grid-template-columns:1fr}
+}
+@media(max-width:480px){
+ .grid{grid-template-columns:1fr}
+ .logo{font-size:18px}
+ .heading h2{font-size:28px}
+ .hero-actions .btn,.hero-actions .outline{width:100%;text-align:center}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+ <div class="logo">SAMRAT <span>ELECTRONICS</span></div>
+ <nav>
+  <a href="#home">Home</a>
+  <a href="#categories">Categories</a>
+  <a href="#products">Products</a>
+  <a href="#about">About</a>
+  <a href="#contact">Contact</a>
+ </nav>
+ <a href="#contact" class="btn">CONTACT US</a>
+</header>
+
+<section class="hero" id="home">
+ <div class="hero-content">
+  <div class="tag">WELCOME TO SAMRAT ELECTRONICS</div>
+  <h1>SMART TECH.<br><span>BETTER LIVING.</span></h1>
+  <p>
+   Discover electronics and home appliances at Samrat Electronics.
+   Explore our collection and contact us for product information
+   and availability.
+  </p>
+  <div class="hero-actions">
+   <a href="#products" class="btn">EXPLORE PRODUCTS ↗</a>
+   <a href="#contact" class="outline">CONTACT STORE</a>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="categories">
+ <div class="heading">
+  <small>OUR COLLECTION</small>
+  <h2>Explore Categories</h2>
+  <p>Explore electronics for your everyday lifestyle.</p>
+ </div>
+ <div class="grid">
+  <div class="category"><div class="icon">❄️</div><h3>Refrigerators</h3><p>Explore refrigerator options for your home.</p></div>
+  <div class="category"><div class="icon">🧺</div><h3>Washing Machines</h3><p>Discover available washing machine models.</p></div>
+  <div class="category"><div class="icon">📺</div><h3>Smart TVs</h3><p>Explore modern television options.</p></div>
+  <div class="category"><div class="icon">🌬️</div><h3>Air Conditioners</h3><p>Discover cooling appliances.</p></div>
+  <div class="category"><div class="icon">🍳</div><h3>Kitchen Appliances</h3><p>Explore useful kitchen electronics.</p></div>
+  <div class="category"><div class="icon">⚡</div><h3>Home Electronics</h3><p>Explore everyday home electronics.</p></div>
+ </div>
+</section>
+
+<section class="section" id="products">
+ <div class="heading">
+  <small>PRODUCT SHOWCASE</small>
+  <h2>Featured Products</h2>
+  <p>Contact the store to confirm product availability.</p>
+ </div>
+ <div class="grid">
+  <div class="card">
+   <img src="https://images.unsplash.com/photo-1571175443880-49e1d25b2bc5?w=700" alt="Washing machine">
+   <div class="card-info"><h3>Washing Machines</h3><p>Explore home laundry appliances.</p><a href="#contact">ENQUIRE NOW ↗</a></div>
+  </div>
+  <div class="card">
+   <img src="https://images.unsplash.com/photo-1571175443880-49e1d25b2bc5?w=700" alt="Home appliance">
+   <div class="card-info"><h3>Home Appliances</h3><p>Find appliances for your home.</p><a href="#contact">ENQUIRE NOW ↗</a></div>
+  </div>
+  <div class="card">
+   <img src="https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?w=700" alt="Television">
+   <div class="card-info"><h3>Televisions</h3><p>Explore television options.</p><a href="#contact">ENQUIRE NOW ↗</a></div>
+  </div>
+ </div>
+</section>
+
+<section class="section about" id="about">
+ <div>
+  <div class="tag">ABOUT OUR STORE</div>
+  <h2>Your Electronics<br><span style="color:#00e5ff">Destination.</span></h2>
+  <p>
+   Samrat Electronics is listed as an electronics business
+   in the Sadar Bazar area of Gurugram.
+   Contact the store for product details and availability.
+  </p>
+ </div>
+ <div class="info">
+  <h3>STORE INFORMATION</h3>
+  <p>📍 Jacobpura Road, Opposite Ravidas Mandir, Sadar Bazar, Gurugram, Haryana</p>
+  <p>📞 +91 99531 33624</p>
+  <p>🏬 Electronics Store</p>
+ </div>
+</section>
+
+<section class="section" id="contact">
+ <div class="contact-box">
+  <div class="tag">LET'S CONNECT</div>
+  <h2>How Can We Help You?</h2>
+  <p>Call the store or send a WhatsApp enquiry for product details.</p>
+  <div class="actions">
+   <a class="btn" href="tel:+919953133624">CALL NOW</a>
+   <a class="btn" href="https://wa.me/919953133624?text=Hello%20Samrat%20Electronics%2C%20I%20want%20product%20details." target="_blank">WHATSAPP</a>
+   <a class="outline" href="https://www.google.com/maps/search/?api=1&query=Samrat+Electronics+Jacobpura+Gurugram" target="_blank">GET DIRECTIONS</a>
+  </div>
+  <iframe class="map" loading="lazy"
+   src="https://maps.google.com/maps?q=Samrat%20Electronics%20Jacobpura%20Gurugram&t=&z=14&ie=UTF8&iwloc=&output=embed">
+  </iframe>
+ </div>
+</section>
+
+<footer>
+ <div class="logo">SAMRAT <span>ELECTRONICS</span></div>
+ <p>Electronics Store | Gurugram, Haryana</p>
+ <p>© 2026 Samrat Electronics. All Rights Reserved.</p>
+ <p>Website concept – Product and business details require owner confirmation.</p>
+</footer>
+
+</body>
+</html>
